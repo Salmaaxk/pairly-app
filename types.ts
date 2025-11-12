@@ -1,0 +1,1 @@
+export type Step = 'intro' | 'handshake' | 'role-selection';
